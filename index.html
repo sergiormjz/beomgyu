@@ -42,7 +42,7 @@
       z-index: -1;
       background:
         linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)),
-        url("fondo.jpeg") center / cover no-repeat;
+        url("fondo.jpg") center / cover no-repeat;
     }
 
     main {
@@ -146,6 +146,15 @@
     /* Móvil */
     @media (max-width: 600px) {
       :root { --gap: 10px; }
+
+      /* Fondo para móvil */
+      body::before {
+        background:
+          linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)),
+          url("fondo-movil.jpg") center / cover no-repeat;
+        background-size: cover;
+        background-position: center;
+      }
 
       main { max-width: min(88vw, 340px); }
 
