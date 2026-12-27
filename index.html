@@ -144,10 +144,35 @@
     a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
     /* Móvil */
-    @media (max-width: 420px) {
-      .header { padding: 16px 24px 18px; }
-      .releases { column-gap: 20px; padding: 16px; }
-      .button { font-size: 13px; }
+    @media (max-width: 600px) {
+      :root { --gap: 10px; }
+
+      main { max-width: min(88vw, 340px); }
+
+      .header { padding: 12px 18px 14px; }
+      .logo { width: 140px; margin-bottom: 6px; }
+      .header p { font-size: 10.5px; }
+
+      .releases {
+        grid-template-columns: repeat(2, minmax(0, 120px));
+        column-gap: 20px;
+        padding: 12px;
+      }
+      .releases h2 { margin: 6px 0; font-size: 12px; }
+      .button { padding: 4px 2px; font-size: 11px; }
+
+      .credits { padding: 12px 8px; font-size: 10px; }
+
+      .social { width: 40px; height: 40px; margin-top: 2px; }
+      .social svg { width: 22px; height: 22px; }
+    }
+
+    /* Cursor personalizado: solo en ordenador (con ratón) */
+    @media (hover: hover) and (pointer: fine) {
+      html,
+      body { cursor: url("cursor.png") 16 16, auto; }
+
+      a { cursor: pointer; }
     }
   </style>
 </head>
